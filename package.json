@@ -1,0 +1,49 @@
+{
+  "name": "pdf-tools",
+  "version": "0.1.0",
+  "description": "Herramientas para trabajar con archivos PDF",
+  "author": "Emmanuel",
+  "main": "main.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "copy-next": "powershell -ExecutionPolicy Bypass -Command \"if (Test-Path '.next/standalone/.next/static') { Remove-Item -Recurse -Force '.next/standalone/.next/static' }; Copy-Item -Recurse -Force '.next/static' '.next/standalone/.next/static'; if (Test-Path 'public') { Copy-Item -Recurse -Force 'public' '.next/standalone/public' }\"",
+    "dist": "npm run build && npm run copy-next && electron-builder"
+  },
+  "build": {
+    "appId": "com.pdf-tools.app",
+    "productName": "PDF Tools",
+
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+
+    "extraResources": [
+      {
+        "from": ".next/standalone/server.js",
+        "to": "next/standalone/server.js"
+      },
+      {
+        "from": ".next/standalone/package.json",
+        "to": "next/standalone/package.json"
+      },
+      {
+        "from": ".next/standalone/node_modules",
+        "to": "next/standalone/node_modules"
+      },
+      {
+        "from": ".next/standalone/.next",
+        "to": "next/standalone/.next"
+      },
+      {
+        "from": ".next/standalone/public",
+        "to": "next/standalone/public"
+      }
+    ],
+
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
