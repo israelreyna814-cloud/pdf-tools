@@ -353,35 +353,7 @@ export default function Home() {
         {/* CTA */}
         <section className="mt-20">
 
-          <div className="rounded-3xl border border-zinc-800 bg-zinc-900 p-8 text-center sm:p-12">
-
-            <div className="mb-4 flex justify-center">
-              <Image
-                src="/pdf.png"
-                alt="PDF"
-                width={50}
-                height={50}
-                className="h-12 w-12 object-contain"
-              />
-            </div>
-
-            <h2 className="text-2xl font-bold sm:text-3xl">
-              ¿Necesitas trabajar con otro PDF?
-            </h2>
-
-            <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-zinc-400 sm:text-base">
-              Utiliza cualquiera de nuestras herramientas gratuitas para
-              trabajar con tus archivos PDF.
-            </p>
-
-            <Link
-              href="/"
-              className="mt-6 inline-flex rounded-xl bg-white px-6 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-zinc-200"
-            >
-              Ver herramientas
-            </Link>
-
-          </div>
+         
 
         </section>
 
