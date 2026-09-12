@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
+
 type Device = "iOS" | "android" | "desktop";
 
 type TutorialStep = {
@@ -169,10 +170,7 @@ export default function Home() {
         {/* HEADER */}
         <header className="mb-14 text-center">
 
-          <div className="mb-5 inline-flex items-center rounded-full border border-zinc-800 bg-zinc-900 px-4 py-2 text-sm text-zinc-400">
-            📄 Herramientas PDF gratuitas
-          </div>
-
+          
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             PDF Tools
           </h1>
@@ -227,19 +225,41 @@ export default function Home() {
               description="Gira las páginas de tu PDF."
             />
 
-            <ToolLink
-              href="/ordenar"
-              icon="↕️"
-              title="Ordenar páginas"
-              description="Cambia el orden de las páginas."
-            />
+          <ToolLink
+            href="/ordenar"
+            icon="↕️"
+            title="Ordenar páginas"
+            description="Cambia el orden de las páginas."
+          />
 
-            <ToolLink
-              href="/extraer"
-              icon="📤"
-              title="Extraer páginas"
-              description="Extrae páginas específicas de un PDF."
-            />
+          <ToolLink
+            href="/extraer"
+            icon="📑"
+            title="Extraer páginas"
+            description="Extrae páginas específicas de un PDF."
+          />
+
+          <ToolLink
+            href="/comprimir"
+            icon="🗜️"
+            title="Comprimir PDF"
+            description="Reduce el tamaño de tu archivo PDF."
+          />
+
+          <ToolLink
+            href="/pdf-a-imagen"
+            icon="🖼️"
+            title="Convertir PDF a Imagen"
+            description="Convierte tus páginas de PDF en imágenes."
+          />
+
+          <ToolLink
+            href="/imagen-a-pdf"
+            icon="📄"
+            title="Convertir Imagen a PDF"
+            description="Convierte tus imágenes en archivos PDF."
+          />
+
 
           </div>
 
